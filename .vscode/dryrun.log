@@ -1,0 +1,8 @@
+make --dry-run --always-make --keep-going --print-directory
+make: Entering directory '/home/styciliria/cosc330_project'
+gcc -c mylib.c
+ar rcs libmylib.a mylib.o
+gcc -fPIC -shared mylib.c -o libmylib.so
+gcc shell.c -L. -lmylib -o shell
+make: Leaving directory '/home/styciliria/cosc330_project'
+ 

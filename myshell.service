@@ -1,0 +1,10 @@
+[Unit]
+Description=Shell Service
+
+[Service]
+ExecStart=/home/ubuntu/project/shell
+Restart=always
+User=ubuntu
+
+[Install]
+WantedBy=multi-user.target
